@@ -23,7 +23,7 @@ The tested Echo was unlocked with **Amonet Checkers v2.0.2**, using its Windows 
 fastbrick.bat
 ```
 
-5. The script checks the device and bootloader and selects the matching payload. For the tested bootloader `44072a3-20240709_170103`, it selected `bin\\fastbrick-20240709.img`. When asked, type `YES` only after confirming the device is the first-generation CHECKERS.
+5. The script checks the device and bootloader and selects the matching payload. For the tested bootloader `44072a3-20240709_170103`, it selected `bin\fastbrick-20240709.img`. When asked, type `YES` only after confirming the device is the first-generation CHECKERS.
 6. **Do not disconnect the power or USB cable.** Amonet rewrites the bootloader and may take several minutes. Wait until the Echo restarts into TWRP. Do not interrupt it, even if the USB connection temporarily disappears.
 
 When Amonet finishes, the Echo should have an unlocked bootloader and **TWRP 3.7.0_9-0** installed. To enter TWRP again later, disconnect power, hold **Volume Up**, and reconnect power.
@@ -33,7 +33,7 @@ If the detected model or bootloader build differs from the target above, or the 
 ### 2. Prepare ADB on Windows
 
 1. Download **SDK Platform-Tools for Windows** from [Google's official page](https://developer.android.com/tools/releases/platform-tools).
-2. Extract the ZIP contents into `C:\\ADB`. The file `adb.exe` must be directly inside that folder.
+2. Extract the ZIP contents into `C:\ADB`. The file `adb.exe` must be directly inside that folder.
 3. Connect the Echo to the PC with a USB data cable and start TWRP.
 4. Open Command Prompt and run:
 
@@ -65,7 +65,7 @@ In Windows:
 2. Copy and run:
 
 ```bat
-certutil -hashfile "%USERPROFILE%\\Downloads\\Amazon-Echo-Show-5-ROOT-8892.img" SHA256
+certutil -hashfile "%USERPROFILE%\Downloads\Amazon-Echo-Show-5-ROOT-8892.img" SHA256
 ```
 
 3. Compare the result with the SHA-256 above. They must match exactly.
@@ -78,7 +78,7 @@ If either value differs, stop. Do not flash the file.
 With the Echo running TWRP, run:
 
 ```bat
-C:\ADB\adb.exe push "%USERPROFILE%\\Downloads\\Amazon-Echo-Show-5-ROOT-8892.img" /sdcard/
+C:\ADB\adb.exe push "%USERPROFILE%\Downloads\Amazon-Echo-Show-5-ROOT-8892.img" /sdcard/
 ```
 
 Wait until ADB reports that the transfer has completed.
@@ -122,7 +122,7 @@ El Echo probado se desbloqueó con **Amonet Checkers v2.0.2**, utilizando su scr
 fastbrick.bat
 ```
 
-5. El script comprueba el dispositivo y la versión del bootloader y selecciona el archivo adecuado. En el bootloader del dispositivo probado, `44072a3-20240709_170103`, seleccionó `bin\\fastbrick-20240709.img`. Cuando lo solicite, escribe `YES` únicamente después de confirmar que se trata del CHECKERS de primera generación.
+5. El script comprueba el dispositivo y la versión del bootloader y selecciona el archivo adecuado. En el bootloader del dispositivo probado, `44072a3-20240709_170103`, seleccionó `bin\fastbrick-20240709.img`. Cuando lo solicite, escribe `YES` únicamente después de confirmar que se trata del CHECKERS de primera generación.
 6. **No desconectes la alimentación ni el cable USB.** Amonet modifica el bootloader y puede tardar varios minutos. Espera hasta que el Echo se reinicie y entre en TWRP. No interrumpas el proceso aunque la conexión USB desaparezca temporalmente.
 
 Al terminar Amonet, el Echo debe tener el bootloader desbloqueado y **TWRP 3.7.0_9-0** instalado. Para volver a entrar en TWRP más adelante, desconecta la alimentación, mantén pulsado **Volumen arriba** y vuelve a conectar la alimentación.
@@ -132,7 +132,7 @@ Si el modelo o la versión del bootloader detectados no coinciden con los indica
 ### 2. Preparar ADB en Windows
 
 1. Descarga **SDK Platform-Tools para Windows** desde la [página oficial de Google](https://developer.android.com/tools/releases/platform-tools).
-2. Descomprime el ZIP en `C:\\ADB`. El archivo `adb.exe` debe quedar directamente dentro de esa carpeta.
+2. Descomprime el ZIP en `C:\ADB`. El archivo `adb.exe` debe quedar directamente dentro de esa carpeta.
 3. Conecta el Echo al PC con un cable USB de datos e inicia TWRP.
 4. Abre el Símbolo del sistema y ejecuta:
 
@@ -164,7 +164,7 @@ En Windows:
 2. Copia y ejecuta:
 
 ```bat
-certutil -hashfile "%USERPROFILE%\\Downloads\\Amazon-Echo-Show-5-ROOT-8892.img" SHA256
+certutil -hashfile "%USERPROFILE%\Downloads\Amazon-Echo-Show-5-ROOT-8892.img" SHA256
 ```
 
 3. Compara el resultado con el SHA-256 anterior. Deben coincidir exactamente.
@@ -177,7 +177,7 @@ Si alguno de los dos valores no coincide, detente. No grabes el archivo.
 Con el Echo iniciado en TWRP, ejecuta:
 
 ```bat
-C:\ADB\adb.exe push "%USERPROFILE%\\Downloads\\Amazon-Echo-Show-5-ROOT-8892.img" /sdcard/
+C:\ADB\adb.exe push "%USERPROFILE%\Downloads\Amazon-Echo-Show-5-ROOT-8892.img" /sdcard/
 ```
 
 Espera a que ADB indique que la transferencia ha terminado.
