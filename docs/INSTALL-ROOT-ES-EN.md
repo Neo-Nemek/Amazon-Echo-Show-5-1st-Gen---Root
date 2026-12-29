@@ -42,11 +42,13 @@ certutil -hashfile "%USERPROFILE%\Downloads\Amazon-Echo-Show-5-ROOT-8892.img" SH
 
 If the hash or size is different, **stop**. Do not flash the file.
 
-### 3. Copy the image to the Echo
+### 3. Prepare ADB and copy the image to the Echo
 
-This method uses ADB from Windows while the Echo is booted into TWRP.
+This method uses Google's Android Platform-Tools (ADB) from Windows while the Echo is booted into TWRP.
 
-1. Connect the Echo to the PC with a USB data cable.
+1. If ADB is not already installed, download **SDK Platform-Tools for Windows** from [Google's official page](https://developer.android.com/tools/releases/platform-tools).
+2. Extract the ZIP contents into a folder named `C:\\ADB`. The file `adb.exe` must be directly inside that folder.
+3. Connect the Echo to the PC with a USB data cable.
 2. Start TWRP on the Echo.
 3. On the PC, open Command Prompt (Start → type `cmd`).
 4. Type the following command and press Enter:
@@ -129,11 +131,13 @@ certutil -hashfile "%USERPROFILE%\Downloads\Amazon-Echo-Show-5-ROOT-8892.img" SH
 
 Si el hash o el tamaño no coinciden, **detente**. No grabes el archivo.
 
-### 3. Copiar la imagen al Echo
+### 3. Preparar ADB y copiar la imagen al Echo
 
-Este método utiliza ADB desde Windows mientras el Echo está iniciado en TWRP.
+Este método utiliza Android Platform-Tools (ADB) de Google desde Windows mientras el Echo está iniciado en TWRP.
 
-1. Conecta el Echo al PC con un cable USB que permita transferir datos.
+1. Si todavía no tienes ADB instalado, descarga **SDK Platform-Tools para Windows** desde la [página oficial de Google](https://developer.android.com/tools/releases/platform-tools).
+2. Descomprime el ZIP en una carpeta llamada `C:\\ADB`. El archivo `adb.exe` debe quedar directamente dentro de esa carpeta.
+3. Conecta el Echo al PC con un cable USB que permita transferir datos.
 2. Inicia TWRP en el Echo.
 3. En el PC, abre el Símbolo del sistema (Inicio → escribe `cmd`).
 4. Escribe este comando y pulsa Intro:
