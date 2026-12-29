@@ -2,6 +2,8 @@
 
 [English](#english) · [Español](#español)
 
+**[Beginner installation guide / Guía de instalación para principiantes](docs/INSTALL-ROOT-ES-EN.md)**
+
 <a id="english"></a>
 
 ## English
