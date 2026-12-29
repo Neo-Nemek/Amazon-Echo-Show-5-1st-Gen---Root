@@ -6,7 +6,7 @@ USB ADB root for the first-generation Amazon Echo Show 5, hardware codename CHEC
 
 ## Download
 
-The verified boot image is published in this repository as **[Amazon-Echo-Show-5-ROOT.img](Amazon-Echo-Show-5-ROOT.img)**.
+The verified boot image is published in this repository as **[Amazon-Echo-Show-5-ROOT-8892.img](Amazon-Echo-Show-5-ROOT-8892.img)**.
 
 - Size: 16,777,216 bytes
 - SHA-256: `59a1987891e25c9ada2371af9e6cc7629effe0a98b6f6076f942e32ecfac2d2b`
