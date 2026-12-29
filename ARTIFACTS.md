@@ -4,7 +4,7 @@
 
 | Field | Value |
 |---|---|
-| Filename | `Amazon-Echo-Show-5-ROOT.img` |
+| Filename | `Amazon-Echo-Show-5-ROOT-8892.img` |
 | Size | 16,777,216 bytes |
 | SHA-256 | `59a1987891e25c9ada2371af9e6cc7629effe0a98b6f6076f942e32ecfac2d2b` |
 | Status | Published; installed to p9 and read-back verified byte-for-byte |
