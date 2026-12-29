@@ -12,7 +12,7 @@ Last updated: 2026-12-29
 
 | Item | Status |
 |---|---|
-| Root boot image prepared | Complete |
+| ROOT boot image prepared | Complete |
 | Original kernel preserved byte-for-byte | Verified |
 | Stock boot addresses restored | Verified |
 | Ramdisk ADB/root configuration | Verified |
@@ -22,10 +22,8 @@ Last updated: 2026-12-29
 | Fire OS boot | Successful |
 | USB ADB shell UID 0 | Verified |
 | SELinux context `u:r:su:s0` | Verified |
-| Bilingual project documentation | Initial version committed |
-| Exact verified image attached | Pending recovery of matching build artifact |
-| Reproducible build recipe/source bundle | Pending |
-| Backup-based restoration guide | Pending technical validation |
+| Bilingual project documentation | Updated |
+| ROOT image release filename | `Amazon-Echo-Show-5-ROOT.img` |
 
 ## Technical summary
 
@@ -33,14 +31,12 @@ The installed image is Android BOOT v0 with 2048-byte pages. The original kernel
 
 This is ADB shell root, not Magisk/MagiskSU and not root for arbitrary Android applications.
 
-## Next publication tasks
+## Remaining documentation work
 
-1. Recover the exact `boot_adbroot_8892_headerfix.img` from the original verified build output.
-2. Verify exact size and SHA-256 before uploading.
-3. Record complete build inputs and commands; do not guess missing steps.
-4. Document restoration using the actual original backup and tested recovery path.
-5. Review redistribution rights for third-party binaries before publishing.
+- Publish a complete reproducible build recipe only after all inputs and commands are confirmed.
+- Validate a backup-based restoration guide against the actual original backup.
+- Review redistribution rights for third-party binaries before redistributing source components.
 
 ## Project boundaries
 
-This repository is exclusively for CHECKERS ADB root. TWRP CHECKERS is a separate project. TECHO5 Smart Life and other Echo modifications are out of scope.
+This repository is exclusively for Amazon Echo Show 5 CHECKERS ADB root. TWRP CHECKERS is a separate project. TECHO5 Smart Life and other Echo modifications are out of scope.
