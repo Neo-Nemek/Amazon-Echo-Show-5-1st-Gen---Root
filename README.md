@@ -12,6 +12,10 @@ USB ADB root for the first-generation Amazon Echo Show 5, hardware codename CHEC
 
 **Verified target:** Fire OS 7.1.2, build NS65751.
 
+### Before installing ROOT
+
+The bootloader must be unlocked and **TWRP 3.7.0_9-0 must be installed** before writing the ROOT image. The tested device was prepared with **Amonet Checkers v2.0.2**: its Windows `fastbrick.bat` procedure unlocks the bootloader and installs TWRP in the same process. The package is specific to Echo Show 5 first generation (CHECKERS). See the [complete beginner guide](docs/INSTALL-ROOT-ES-EN.md) and the [Amonet CHECKERS XDA thread](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-1st-gen-2019-checkers.4762900/).
+
 ### Download
 
 The verified boot image is published in this repository as **[Amazon-Echo-Show-5-ROOT-8892.img](Amazon-Echo-Show-5-ROOT-8892.img)**.
@@ -52,6 +56,10 @@ This project is specific to H23K37 / CHECKERS running Fire OS 7.1.2 build NS6575
 Acceso root mediante ADB USB para el Amazon Echo Show 5 de primera generación, modelo H23K37 y codename CHECKERS.
 
 **Objetivo verificado:** Fire OS 7.1.2, compilación NS65751.
+
+### Antes de instalar ROOT
+
+Antes de grabar la imagen ROOT, el bootloader debe estar desbloqueado y **TWRP 3.7.0_9-0 debe estar instalado**. El dispositivo probado se preparó con **Amonet Checkers v2.0.2**: su procedimiento para Windows `fastbrick.bat` desbloquea el bootloader e instala TWRP en el mismo proceso. El paquete es específico del Echo Show 5 de primera generación (CHECKERS). Consulta la [guía completa para principiantes](docs/INSTALL-ROOT-ES-EN.md) y el [hilo de Amonet CHECKERS en XDA](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-1st-gen-2019-checkers.4762900/).
 
 ### Descarga
 
