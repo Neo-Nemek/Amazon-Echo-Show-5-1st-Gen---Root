@@ -1,22 +1,23 @@
-# Amazon Echo Show 5 (1st Gen) — CHECKERS ADB Root
+# Amazon Echo Show 5 (1st Gen) — ADB ROOT
 
-Independent documentation for USB ADB root on the first-generation Amazon Echo Show 5, hardware codename CHECKERS, model H23K37.
+USB ADB root for the first-generation Amazon Echo Show 5, hardware codename CHECKERS, model H23K37.
 
-**Tested target:** Fire OS 7.1.2, build NS65751.
+**Verified target:** Fire OS 7.1.2, build NS65751.
+
+## Download
+
+The verified boot image is published in this repository as **[Amazon-Echo-Show-5-ROOT.img](Amazon-Echo-Show-5-ROOT.img)**.
+
+- Size: 16,777,216 bytes
+- SHA-256: `59a1987891e25c9ada2371af9e6cc7629effe0a98b6f6076f942e32ecfac2d2b`
+
+Verify the file size and SHA-256 before using it. Do not use similarly named images from other sources.
 
 ## Result
 
 The installed boot image provides root in the USB ADB shell: UID 0, SELinux context `u:r:su:s0`. It is not Magisk or MagiskSU and does not grant root to arbitrary Android apps. No ADB TCP listener on port 5555 is enabled.
 
 The original kernel is preserved byte-for-byte. The modifications are in the boot ramdisk and boot image metadata.
-
-## Verified image identity
-
-- File: `boot_adbroot_8892_headerfix.img`
-- Size: 16,777,216 bytes
-- SHA-256: `59a1987891e25c9ada2371af9e6cc7629effe0a98b6f6076f942e32ecfac2d2b`
-
-The exact binary is **not yet published**. A separate upload named `boot_8892.img` has a different hash and is expressly excluded. Never flash an image based only on a similar filename.
 
 ## Technical notes
 
@@ -32,12 +33,10 @@ The installed partition p9 (`/dev/block/mmcblk0p9`) was read back and verified b
 
 ## Safety and compatibility
 
-This documentation is specific to H23K37 / CHECKERS, Fire OS 7.1.2 build NS65751. No compatibility with other Echo models, hardware revisions, or builds is claimed. Boot modification can make a device unbootable. Preserve a full original partition backup and verify artifact hashes before any write.
-
-A complete reproducible build recipe, exact verified binary, and backup-based restoration procedure remain to be published after their source materials are recovered and checked.
+This project is specific to H23K37 / CHECKERS running Fire OS 7.1.2 build NS65751. Compatibility with other Echo models, hardware revisions, or builds is not claimed. Boot modification can make a device unbootable. Preserve a full original partition backup and verify the artifact hash before any write.
 
 ## Project boundary
 
-This repository is only for CHECKERS ADB root. TWRP CHECKERS is a separate project. TECHO5 Smart Life and other Echo modifications are out of scope.
+This repository is only for Amazon Echo Show 5 CHECKERS ADB root. TWRP CHECKERS is a separate project. TECHO5 Smart Life and other Echo modifications are out of scope.
 
 No license has been assigned; all rights are reserved by default.
