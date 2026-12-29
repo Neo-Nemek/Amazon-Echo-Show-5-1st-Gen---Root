@@ -7,11 +7,27 @@ Last updated: 2026-12-29
 - Amazon Echo Show 5, first generation
 - Model H23K37; hardware codename CHECKERS
 - Fire OS 7.1.2, build NS65751
+- Tested bootloader build: `44072a3-20240709_170103`
+
+## Device preparation
+
+The tested device was prepared with **Amonet Checkers v2.0.2** on Windows:
+
+- Package: `amonet-checkers-v2.0.2.zip`
+- Launcher: `fastbrick.bat`
+- Payload selected for the tested LK build: `bin/fastbrick-20240709.img`
+- The procedure unlocked the bootloader and installed **TWRP 3.7.0_9-0** in the same process.
+- FASTBOOT button combination: Volume Down + Volume Up + Microphone Off while reconnecting power.
+- TWRP startup: hold Volume Up while reconnecting power.
+
+The public beginner guide documents these prerequisites and the sequence before installing the ROOT image. Use only the CHECKERS first-generation package; packages for other Echo models are not interchangeable.
 
 ## Confirmed implementation
 
 | Item | Status |
 |---|---|
+| Amonet CHECKERS v2.0.2 bootloader unlock | Complete on tested device |
+| TWRP 3.7.0_9-0 installed | Complete on tested device |
 | ROOT boot image prepared | Complete |
 | Original kernel preserved byte-for-byte | Verified |
 | Stock boot addresses restored | Verified |
@@ -36,7 +52,3 @@ This is ADB shell root, not Magisk/MagiskSU and not root for arbitrary Android a
 - Publish a complete reproducible build recipe only after all inputs and commands are confirmed.
 - Validate a backup-based restoration guide against the actual original backup.
 - Review redistribution rights for third-party binaries before redistributing source components.
-
-## Project boundaries
-
-This repository is exclusively for Amazon Echo Show 5 CHECKERS ADB root. TWRP CHECKERS is a separate project. TECHO5 Smart Life and other Echo modifications are out of scope.
