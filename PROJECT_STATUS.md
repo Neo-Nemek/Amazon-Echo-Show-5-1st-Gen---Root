@@ -23,7 +23,7 @@ Last updated: 2026-12-29
 | USB ADB shell UID 0 | Verified |
 | SELinux context `u:r:su:s0` | Verified |
 | Bilingual project documentation | Updated |
-| ROOT image release filename | `Amazon-Echo-Show-5-ROOT.img` |
+| ROOT image release filename | `Amazon-Echo-Show-5-ROOT-8892.img` |
 
 ## Technical summary
 
