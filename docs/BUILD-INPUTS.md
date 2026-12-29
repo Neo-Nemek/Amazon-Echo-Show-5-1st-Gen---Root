@@ -13,7 +13,7 @@ The repository includes an offline image-builder script for technical reference.
 
 ## Verified release image
 
-- Published release filename: `Amazon-Echo-Show-5-ROOT.img`.
+- Published release filename: `Amazon-Echo-Show-5-ROOT-8892.img`.
 - Expected size: 16,777,216 bytes.
 - SHA-256 of the installed and verified image: `59a1987891e25c9ada2371af9e6cc7629effe0a98b6f6076f942e32ecfac2d2b`.
 
