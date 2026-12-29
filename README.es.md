@@ -4,6 +4,12 @@ Acceso root mediante ADB USB para el Amazon Echo Show 5 de primera generación, 
 
 **Objetivo verificado:** Fire OS 7.1.2, compilación NS65751.
 
+**[Guía de instalación para principiantes / Beginner installation guide](docs/INSTALL-ROOT-ES-EN.md)**
+
+## Antes de instalar ROOT
+
+Antes de grabar la imagen ROOT, el bootloader debe estar desbloqueado y **TWRP 3.7.0_9-0 debe estar instalado**. El dispositivo probado se preparó con **Amonet Checkers v2.0.2**: su procedimiento para Windows `fastbrick.bat` desbloquea el bootloader e instala TWRP en el mismo proceso. El paquete es específico del Echo Show 5 de primera generación (CHECKERS). Consulta la [guía completa para principiantes](docs/INSTALL-ROOT-ES-EN.md) y el [hilo de Amonet CHECKERS en XDA](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-1st-gen-2019-checkers.4762900/).
+
 ## Descarga
 
 La imagen boot verificada está publicada en este repositorio con este nombre:
@@ -36,4 +42,3 @@ La partición p9 instalada (`/dev/block/mmcblk0p9`) se leyó de nuevo y se verif
 ## Seguridad y compatibilidad
 
 Este proyecto se limita al H23K37 / CHECKERS con Fire OS 7.1.2 compilación NS65751. No se afirma compatibilidad con otros modelos Echo, revisiones de hardware ni compilaciones. Modificar el arranque puede dejar el dispositivo sin iniciar. Conserva una copia completa de las particiones originales y verifica el hash del archivo antes de escribir.
-
