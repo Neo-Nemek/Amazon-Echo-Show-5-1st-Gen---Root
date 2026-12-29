@@ -37,8 +37,3 @@ La partición p9 instalada (`/dev/block/mmcblk0p9`) se leyó de nuevo y se verif
 
 Este proyecto se limita al H23K37 / CHECKERS con Fire OS 7.1.2 compilación NS65751. No se afirma compatibilidad con otros modelos Echo, revisiones de hardware ni compilaciones. Modificar el arranque puede dejar el dispositivo sin iniciar. Conserva una copia completa de las particiones originales y verifica el hash del archivo antes de escribir.
 
-## Separación del proyecto
-
-Este repositorio es exclusivamente para ROOT ADB del Amazon Echo Show 5 CHECKERS. TWRP CHECKERS es un proyecto separado. TECHO5 Smart Life y otras modificaciones Echo quedan fuera de alcance.
-
-No se ha asignado licencia; por defecto, todos los derechos quedan reservados.
